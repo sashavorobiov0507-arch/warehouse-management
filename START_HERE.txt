@@ -1,0 +1,21 @@
+СИСТЕМА УПРАВЛЕНИЯ СКЛАДОМ
+
+1. Установите JDK 17 или новее.
+2. Установите Apache Maven.
+3. Распакуйте архив в отдельную папку.
+4. Откройте терминал в папке warehouse-management.
+5. Для сборки выполните mvn clean package или запустите build.bat.
+6. Для запуска выполните java -jar target/warehouse-management.jar
+   или запустите run.bat.
+
+При первом запуске появится файл warehouse.db — это база данных программы.
+Не удаляйте его, если хотите сохранить введённые товары и операции.
+
+В проекте использовано ровно пять паттернов:
+- Singleton — DatabaseManager;
+- Factory Method — OperationFactory и три фабрики операций;
+- Facade — WarehouseService;
+- Observer — StockNotifier и StockObserver;
+- Strategy — ReportStrategy и классы отчётов.
+
+Исходный код находится в src/main/java, тест — в src/test/java.
